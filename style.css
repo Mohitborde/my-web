@@ -1,0 +1,29 @@
+a{
+    margin-right: 200px;
+    color: white;
+    text-decoration: none;
+}
+#navbar{
+    height: 60px;
+    background-color: black;
+    border-radius: 10px;
+}
+.ContentBox{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+}
+#logo{
+    font-size: 25px;
+    color: coral;
+}
+button{
+     background-color: coral;
+}
+footer{
+    margin-top: 700px;
+    text-align: center;
+    color: white;
+    background-color: black;
+}
